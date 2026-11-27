@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aimtoluv.lab",
+      "sha256_cert_fingerprints": [
+        "6E:D4:B9:BF:DF:32:3B:55:68:10:24:79:E3:B5:F1:B0:69:48:51:11:0C:0C:36:C2:67:33:0C:FE:CB:DB:A4:16"
+      ]
+    }
+  }
+]
